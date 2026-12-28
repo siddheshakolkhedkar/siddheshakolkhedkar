@@ -32,36 +32,44 @@
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <strong>Data Analysis &amp; Processing</strong><br/><br/>
-      <img src="assets/inventory/data-analysis.png" width="192" alt="Pandas, NumPy"/>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <strong>Databases &amp; Querying</strong><br/><br/>
-      <img src="assets/inventory/databases.png" width="288" alt="SQL, DuckDB, PostgreSQL"/>
-    </td>
+    <td width="49%"><strong>Data Analysis &amp; Processing</strong></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_grass_block.png" width="56" height="56" alt="Grass Block" title="Grass Block"/><br/><samp>Pandas</samp></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_iron_block.png" width="56" height="56" alt="Block of Iron" title="Block of Iron"/><br/><samp>NumPy</samp></td>
+    <td></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <strong>Visualization &amp; Dashboards</strong><br/><br/>
-      <img src="assets/inventory/visualization.png" width="192" alt="Plotly, Streamlit"/>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <strong>Machine Learning &amp; Computer Vision</strong><br/><br/>
-      <img src="assets/inventory/machine-learning.png" width="288" alt="scikit-learn, PyTorch, OpenCV"/>
-    </td>
+    <td width="49%"><strong>Databases &amp; Querying</strong></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_chiseled_bookshelf.png" width="56" height="56" alt="Chiseled Bookshelf" title="Chiseled Bookshelf"/><br/><samp>SQL</samp></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_gold_block.png" width="56" height="56" alt="Block of Gold" title="Block of Gold"/><br/><samp>DuckDB</samp></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_lapis_block.png" width="56" height="56" alt="Lapis Lazuli Block" title="Lapis Lazuli Block"/><br/><samp>PostgreSQL</samp></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <strong>Programming Languages</strong><br/><br/>
-      <img src="assets/inventory/languages.png" width="192" alt="Python, C++"/>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <strong>Application Development &amp; Version Control</strong><br/><br/>
-      <img src="assets/inventory/development.png" width="288" alt="FastAPI, React, Git"/>
-    </td>
+    <td width="49%"><strong>Visualization &amp; Dashboards</strong></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_amethyst_block.png" width="56" height="56" alt="Amethyst Block" title="Amethyst Block"/><br/><samp>Plotly</samp></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_redstone_lamp.png" width="56" height="56" alt="Redstone Lamp" title="Redstone Lamp"/><br/><samp>Streamlit</samp></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td width="49%"><strong>Machine Learning &amp; Computer Vision</strong></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_enchanting_table.png" width="56" height="56" alt="Enchanting Table" title="Enchanting Table"/><br/><samp>scikit-learn</samp></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_magma_block.png" width="56" height="56" alt="Magma Block" title="Magma Block"/><br/><samp>PyTorch</samp></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_observer.png" width="56" height="56" alt="Observer" title="Observer"/><br/><samp>OpenCV</samp></td>
+  </tr>
+  <tr>
+    <td width="49%"><strong>Programming Languages</strong></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_emerald_block.png" width="56" height="56" alt="Block of Emerald" title="Block of Emerald"/><br/><samp>Python</samp></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_diamond_block.png" width="56" height="56" alt="Block of Diamond" title="Block of Diamond"/><br/><samp>C++</samp></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td width="49%"><strong>Application Development &amp; Version Control</strong></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_redstone_block.png" width="56" height="56" alt="Block of Redstone" title="Block of Redstone"/><br/><samp>FastAPI</samp></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_beacon.png" width="56" height="56" alt="Beacon" title="Beacon"/><br/><samp>React</samp></td>
+    <td align="center" width="17%"><img src="https://raw.githubusercontent.com/iMumd/mcicons/7c8559551884b42e18a814435588b6ec2781cd47/public/icons/minecraft_crafting_table.png" width="56" height="56" alt="Crafting Table" title="Crafting Table"/><br/><samp>Git</samp></td>
   </tr>
 </table>
+
+<sub>Block icons linked from <a href="https://github.com/iMumd/mcicons">McIcons</a>. Unofficial fan-themed profile; not affiliated with Mojang or Microsoft.</sub>
 
 ## Current quests
 
