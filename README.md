@@ -30,14 +30,38 @@
 
 ## Tool inventory
 
-| Category | Tools |
-| :--- | :--- |
-| **Data Analysis & Processing** | ![Pandas](https://img.shields.io/badge/Pandas-35634E?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-35634E?style=flat-square&logo=numpy&logoColor=white) |
-| **Databases & Querying** | ![SQL](https://img.shields.io/badge/SQL-466D62?style=flat-square&logo=postgresql&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-466D62?style=flat-square&logo=duckdb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-466D62?style=flat-square&logo=postgresql&logoColor=white) |
-| **Visualization & Dashboards** | ![Plotly](https://img.shields.io/badge/Plotly-76633D?style=flat-square&logo=plotly&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-76633D?style=flat-square&logo=streamlit&logoColor=white) |
-| **Machine Learning & Computer Vision** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-345B68?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-345B68?style=flat-square&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-345B68?style=flat-square&logo=opencv&logoColor=white) |
-| **Programming Languages** | ![Python](https://img.shields.io/badge/Python-526044?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-526044?style=flat-square&logo=cplusplus&logoColor=white) |
-| **Application Development & Version Control** | ![FastAPI](https://img.shields.io/badge/FastAPI-5B5046?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-5B5046?style=flat-square&logo=react&logoColor=white) ![Git](https://img.shields.io/badge/Git-5B5046?style=flat-square&logo=git&logoColor=white) |
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Data Analysis &amp; Processing</strong><br/><br/>
+      <img src="assets/inventory/data-analysis.png" width="192" alt="Pandas, NumPy"/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Databases &amp; Querying</strong><br/><br/>
+      <img src="assets/inventory/databases.png" width="288" alt="SQL, DuckDB, PostgreSQL"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Visualization &amp; Dashboards</strong><br/><br/>
+      <img src="assets/inventory/visualization.png" width="192" alt="Plotly, Streamlit"/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Machine Learning &amp; Computer Vision</strong><br/><br/>
+      <img src="assets/inventory/machine-learning.png" width="288" alt="scikit-learn, PyTorch, OpenCV"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Programming Languages</strong><br/><br/>
+      <img src="assets/inventory/languages.png" width="192" alt="Python, C++"/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Application Development &amp; Version Control</strong><br/><br/>
+      <img src="assets/inventory/development.png" width="288" alt="FastAPI, React, Git"/>
+    </td>
+  </tr>
+</table>
 
 ## Current quests
 
