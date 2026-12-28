@@ -1,0 +1,61 @@
+<!-- Keep assets/world.gif in this repository next to this README. -->
+<div align="center">
+  <img src="assets/world.gif" width="100%" alt="Siddhesh Akolkhedkar — animated pixel-art landscape, Machine Learning and Software" />
+
+  **Mechanical Engineering @ NIT Trichy · Aspiring ML Engineer**
+
+  I build data-driven software, explore how machine learning works under the hood, and turn experiments into usable applications.
+
+  [Explore my repositories](https://github.com/siddheshakolkhedkar?tab=repositories)
+</div>
+
+---
+
+## About me
+
+- Undergraduate at **National Institute of Technology, Tiruchirappalli**.
+- My interests: **applied machine learning, data analytics, computer vision and NLP**.
+- I enjoy understanding the fundamentals of a model, not just calling an API.
+- Currently strengthening my ML foundations, software engineering and problem-solving in C++.
+
+## Featured builds
+
+| Project | What I built |
+| :--- | :--- |
+| **[Zippto Night Owl](https://github.com/siddheshakolkhedkar/India-AI-open)** | Business intelligence dashboard and AI-assisted data Q&A for evaluating the economics of midnight grocery delivery. |
+| **[MetricWatch](https://github.com/siddheshakolkhedkar/MetricWatch)** | Business metric anomaly detection, incident grouping and AI-generated analysis from CSV data. |
+| **[MediMitra](https://github.com/siddheshakolkhedkar/WinterHacks)** | AI-assisted medication management PWA with medicine label checks, dose tracking and caregiver coordination. |
+| **[Transformer from scratch](https://github.com/siddheshakolkhedkar/NLP)** | A PyTorch-based Transformer classifier for emotion recognition on conversational text. |
+| **[Object Boundary Tracker](https://github.com/siddheshakolkhedkar/Object_boundary_tracker)** | Real-time webcam object tracking using classical OpenCV, edge detection and contour analysis. |
+
+## Tool inventory
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-254940?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-254940?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-254940?style=flat-square&logo=postgresql&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-254940?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-254940?style=flat-square&logo=opencv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-254940?style=flat-square&logo=scikitlearn&logoColor=white)
+
+![Pandas](https://img.shields.io/badge/pandas-254940?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-254940?style=flat-square&logo=numpy&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-254940?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-254940?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-254940?style=flat-square&logo=git&logoColor=white)
+![React](https://img.shields.io/badge/React-254940?style=flat-square&logo=react&logoColor=white)
+
+</div>
+
+## Current quests
+
+- Deepen my understanding of machine learning and deep learning.
+- Build end-to-end AI systems that are useful, reliable and easy to use.
+- Improve data structures, algorithms and software development skills.
+
+---
+
+<div align="center">
+  <sub>Always learning. Always building. One block at a time.</sub>
+</div>
