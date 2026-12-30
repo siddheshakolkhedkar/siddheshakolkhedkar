@@ -2,23 +2,25 @@
 <div align="center">
   <img src="assets/world.gif" width="100%" alt="Siddhesh Akolkhedkar — animated pixel-art landscape, Machine Learning and Data Analyst" />
 
-  **Mechanical Engineering @ NIT Trichy · Aspiring ML Engineer & Data Analyst**
+  <samp><strong>Mechanical Engineering @ NIT Trichy · Aspiring ML Engineer &amp; Data Analyst</strong></samp>
 
   I analyze data, uncover actionable insights, and build machine learning solutions that turn experiments into practical applications.
+
+  <a href="https://github.com/siddheshakolkhedkar?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsiddheshakolkhedkar&amp;query=%24.public_repos&amp;label=PUBLIC%20REPOS&amp;color=568D79&amp;labelColor=193C46&amp;style=flat-square&amp;logo=github&amp;logoColor=D8E8C7" alt="Live public repository count"/></a>
 
   [Explore my repositories](https://github.com/siddheshakolkhedkar?tab=repositories)
 </div>
 
----
+<img src="assets/sections/divider.png" width="100%" alt=""/>
 
-## About me
+## <img src="assets/sections/player-profile.png" width="100%" alt="Player profile"/>
 
 - Undergraduate at **National Institute of Technology, Tiruchirappalli**.
 - My interests: **applied machine learning, data analytics, computer vision and NLP**.
 - I enjoy understanding the fundamentals of a model, not just calling an API.
 - Currently strengthening my ML foundations, data analytics, SQL and problem-solving in C++.
 
-## Featured builds
+## <img src="assets/sections/featured-builds.png" width="100%" alt="Featured builds"/>
 
 | Project | What I built |
 | :--- | :--- |
@@ -28,7 +30,7 @@
 | **[Transformer from scratch](https://github.com/siddheshakolkhedkar/NLP)** | A PyTorch-based Transformer classifier for emotion recognition on conversational text. |
 | **[Object Boundary Tracker](https://github.com/siddheshakolkhedkar/Object_boundary_tracker)** | Real-time webcam object tracking using classical OpenCV, edge detection and contour analysis. |
 
-## Tool inventory
+## <img src="assets/sections/tool-inventory.png" width="100%" alt="Tool inventory"/>
 
 <table>
   <tr>
@@ -71,13 +73,13 @@
 
 <sub>Block icons linked from <a href="https://github.com/iMumd/mcicons">McIcons</a>. Unofficial fan-themed profile; not affiliated with Mojang or Microsoft.</sub>
 
-## Current quests
+## <img src="assets/sections/current-quests.png" width="100%" alt="Current quests"/>
 
-- Deepen my understanding of machine learning and deep learning.
-- Build end-to-end AI systems that are useful, reliable and easy to use.
-- Improve my data analysis, visualization, SQL and problem-solving skills.
+- [ ] Deepen my understanding of machine learning and deep learning.
+- [ ] Build end-to-end AI systems that are useful, reliable and easy to use.
+- [ ] Improve my data analysis, visualization, SQL and problem-solving skills.
 
----
+<img src="assets/sections/divider.png" width="100%" alt=""/>
 
 <div align="center">
   <sub>Always learning. Always building. One block at a time.</sub>
